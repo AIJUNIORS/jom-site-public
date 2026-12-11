@@ -1,0 +1,624 @@
+{
+ "app": "Journey of Money",
+ "tagline": "Read. Ride. Turn.",
+ "generated_at": "2026-12-11T02:53+00:00",
+ "data_updated": "2026-12-09T00:39:08.325Z",
+ "phases": [
+  {
+   "k": "F",
+   "name": "Fear",
+   "desc": "Stress, flows out"
+  },
+  {
+   "k": "E",
+   "name": "Early recovery",
+   "desc": "Policy eases"
+  },
+  {
+   "k": "V",
+   "name": "Visible recovery",
+   "desc": "Growth broad"
+  },
+  {
+   "k": "M",
+   "name": "Maturity",
+   "desc": "Late cycle"
+  },
+  {
+   "k": "S",
+   "name": "Slowdown",
+   "desc": "Defensives lead"
+  }
+ ],
+ "regions": [
+  {
+   "name": "India",
+   "phase": "V",
+   "share": 39,
+   "runner_up": "E",
+   "runner_up_share": 33.2,
+   "margin": 5.8,
+   "conviction": "Low (signals split)",
+   "coverage": 83,
+   "answered": 18,
+   "total": 18,
+   "votes": {
+    "F": 0,
+    "E": 33.2,
+    "V": 39,
+    "M": 25.5,
+    "S": 2.3
+   },
+   "contra_top": "V",
+   "extreme": null,
+   "trend": {
+    "phase": "V",
+    "etfs": [
+     {
+      "t": "NIFTYBEES",
+      "name": "Nippon India ETF Nifty 50 BeES",
+      "listing": "IN"
+     },
+     {
+      "t": "HDFCBSE500",
+      "name": "HDFC BSE 500 ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "NIF100BEES",
+      "name": "Nippon India ETF Nifty 100",
+      "listing": "IN"
+     },
+     {
+      "t": "IT",
+      "name": "India ETF tracking Nifty IT",
+      "listing": "IN"
+     },
+     {
+      "t": "Digital",
+      "name": "India digital / new-age tech ETF (confirm: TNIDETF?)",
+      "listing": "IN"
+     },
+     {
+      "t": "Media",
+      "name": "India ETF tracking Nifty Media",
+      "listing": "IN"
+     },
+     {
+      "t": "ALPHA",
+      "name": "Nifty Alpha 50 ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "Hang Seng",
+      "name": "India-listed Hang Seng ETF",
+      "listing": "IN"
+     }
+    ],
+    "idea": "Ride growth, momentum and broad benchmarks while breadth stays wide.",
+    "why": "Broad benchmarks capture a wide rally; IT and Digital ride global growth and earnings upgrades; Media tracks rising consumption and advertising; ALPHA (Nifty Alpha 50: high recent outperformers) works best in steady uptrends; Hang Seng adds Asia/China recovery exposure."
+   },
+   "contra": {
+    "phase": "V",
+    "act_now": false,
+    "etfs": [
+     {
+      "t": "Energy",
+      "name": "India ETF tracking Nifty Energy",
+      "listing": "IN"
+     },
+     {
+      "t": "Infra",
+      "name": "India ETF tracking Nifty Infrastructure",
+      "listing": "IN"
+     },
+     {
+      "t": "Defence",
+      "name": "India defence ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "Manufacturing",
+      "name": "India manufacturing ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "MNC",
+      "name": "India ETF tracking Nifty MNC",
+      "listing": "IN"
+     },
+     {
+      "t": "CPSE",
+      "name": "CPSE ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "Railways",
+      "name": "India railways PSU ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "Bharat 22",
+      "name": "Bharat 22 ETF",
+      "listing": "IN"
+     },
+     {
+      "t": "NV20BEES",
+      "name": "Nippon India ETF Nifty 50 Value 20",
+      "listing": "IN"
+     },
+     {
+      "t": "DIVOPPBEES",
+      "name": "Nippon India ETF Dividend Opportunities",
+      "listing": "IN"
+     }
+    ],
+    "idea": "Start rotating into late-cycle Maturity assets that the growth rally has ignored.",
+    "why": "A strong growth rally leaves energy, PSU, defence, capex and value stocks behind. As crude, G-sec yields and CPI start rising and RBI turns hawkish, these late-cycle beneficiaries take over - rotating early buys them before the crowd.",
+    "trigger": "Inflation or breakevens rising, oil above a rising 40-week average, valuations in the top 20%, breadth narrowing while the index makes highs."
+   },
+   "label": "India",
+   "needs_refresh": 3
+  },
+  {
+   "name": "US",
+   "phase": "M",
+   "share": 44.3,
+   "runner_up": "S",
+   "runner_up_share": 28.6,
+   "margin": 15.7,
+   "conviction": "High",
+   "coverage": 87,
+   "answered": 16,
+   "total": 16,
+   "votes": {
+    "F": 7.1,
+    "E": 0,
+    "V": 20,
+    "M": 44.3,
+    "S": 28.6
+   },
+   "contra_top": "V",
+   "extreme": null,
+   "trend": {
+    "phase": "M",
+    "etfs": [
+     {
+      "t": "XLE",
+      "name": "Energy Select Sector SPDR",
+      "listing": "US"
+     },
+     {
+      "t": "XLB",
+      "name": "Materials Select Sector SPDR (US; the Canadian XLB is a bond fund)",
+      "listing": "US"
+     },
+     {
+      "t": "PAVE",
+      "name": "Global X US Infrastructure Development ETF",
+      "listing": "US"
+     },
+     {
+      "t": "COWZ",
+      "name": "Pacer US Cash Cows 100 ETF",
+      "listing": "US"
+     },
+     {
+      "t": "EQL",
+      "name": "Invesco S&P 500 Equal Weight Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "FCUV",
+      "name": "Fidelity U.S. Value ETF Series L Trust Units",
+      "listing": "CA"
+     },
+     {
+      "t": "VIG",
+      "name": "Vanguard Dividend Appreciation ETF",
+      "listing": "US"
+     },
+     {
+      "t": "OIH",
+      "name": "VanEck Oil Services ETF",
+      "listing": "US"
+     },
+     {
+      "t": "XOP",
+      "name": "SPDR S&P Oil & Gas Exploration & Production ETF",
+      "listing": "US"
+     }
+    ],
+    "idea": "Ride commodities, value, dividends and capex beneficiaries.",
+    "why": "Energy and materials gain from commodity inflation; infrastructure (PAVE) benefits from late-cycle inflation and capex; free-cash-flow, equal-weight, value and dividend-growth funds (COWZ, EQL, FCUV, VIG) hold up as leadership broadens and rates rise. Oil services and exploration (OIH, XOP) are the highest-beta energy plays on late-cycle capex."
+   },
+   "contra": {
+    "phase": "M",
+    "act_now": false,
+    "etfs": [
+     {
+      "t": "XLP",
+      "name": "Consumer Staples Select Sector SPDR",
+      "listing": "US"
+     },
+     {
+      "t": "XLV",
+      "name": "Health Care Select Sector SPDR",
+      "listing": "US"
+     },
+     {
+      "t": "IHI",
+      "name": "iShares US Medical Devices ETF",
+      "listing": "US"
+     },
+     {
+      "t": "FCUQ",
+      "name": "Fidelity U.S. High Quality ETF Series L Trust Units",
+      "listing": "CA"
+     },
+     {
+      "t": "XSUS",
+      "name": "iShares ESG Aware MSCI USA Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "ZJG",
+      "name": "BMO Junior Gold Index ETF",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Rotate defensive into the Slowdown assets while they are cheap and unloved.",
+    "why": "Late-cycle euphoria leaves staples, health care and quality cheap. When the curve flattens or inverts, claims rise and earnings revisions slow, defensives outperform - rotate in early.",
+    "trigger": "PMI peaking, yield curve flat/inverted, central bank hawkish, earnings revisions slowing, extreme greed or crowded positioning."
+   },
+   "label": "US",
+   "needs_refresh": 0
+  },
+  {
+   "name": "Canada",
+   "phase": "M",
+   "share": 33.9,
+   "runner_up": "E",
+   "runner_up_share": 20.9,
+   "margin": 13,
+   "conviction": "Medium",
+   "coverage": 66,
+   "answered": 12,
+   "total": 12,
+   "votes": {
+    "F": 8.8,
+    "E": 20.9,
+    "V": 19.5,
+    "M": 33.9,
+    "S": 16.9
+   },
+   "contra_top": "V",
+   "extreme": null,
+   "trend": {
+    "phase": "M",
+    "etfs": [
+     {
+      "t": "XEG",
+      "name": "iShares S&P/TSX Capped Energy Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "XMA",
+      "name": "iShares S&P/TSX Capped Materials Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "MORE",
+      "name": "Mackenzie Core Resources ETF Trust Unit",
+      "listing": "CA"
+     },
+     {
+      "t": "VDY",
+      "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "ZVC",
+      "name": "BMO MSCI Canada Value Index ETF CAD Units Trust Units",
+      "listing": "CA"
+     },
+     {
+      "t": "MCLC",
+      "name": "Manulife Multifactor Canadian Large Cap Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "PPLN",
+      "name": "Global X Equal Weight Canadian Pipelines Index ETF Class A",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Ride commodities, value, dividends and capex beneficiaries.",
+    "why": "Energy (XEG) and materials (XMA) gain from rising oil and metals; MORE (Mackenzie Core Resources) adds resource exposure; dividend, value and multifactor large-cap funds (VDY, ZVC, MCLC) hold up when rates rise. Pipelines (PPLN) have contracted, inflation-linked tolls and high yields."
+   },
+   "contra": {
+    "phase": "M",
+    "act_now": false,
+    "etfs": [
+     {
+      "t": "XST",
+      "name": "iShares S&P/TSX Capped Consumer Staples Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "RING",
+      "name": "Global X Equal Weight Canadian Telecommunications Index ETF Trust Units",
+      "listing": "CA"
+     },
+     {
+      "t": "FCCQ",
+      "name": "Fidelity Canadian High Quality ETF Trust Units Series L",
+      "listing": "CA"
+     },
+     {
+      "t": "XESG",
+      "name": "iShares ESG Aware MSCI Canada Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "MART",
+      "name": "Global X Equal Weight Canadian Groceries & Staples Index ETF Trust Unit A",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Rotate defensive into the Slowdown assets while they are cheap and unloved.",
+    "why": "At the peak of an oil/rate cycle, staples, telecoms and quality are cheap. As unemployment and housing turn and the BoC pauses, they lead.",
+    "trigger": "PMI peaking, yield curve flat/inverted, central bank hawkish, earnings revisions slowing, extreme greed or crowded positioning."
+   },
+   "label": "Canada",
+   "needs_refresh": 4
+  },
+  {
+   "name": "Global",
+   "phase": "F",
+   "share": 35.7,
+   "runner_up": "V",
+   "runner_up_share": 33.3,
+   "margin": 2.4,
+   "conviction": "Low (signals split)",
+   "coverage": 86,
+   "answered": 11,
+   "total": 11,
+   "votes": {
+    "F": 35.7,
+    "E": 4.8,
+    "V": 33.3,
+    "M": 14.3,
+    "S": 11.9
+   },
+   "contra_top": "V",
+   "extreme": null,
+   "trend": {
+    "phase": "F",
+    "etfs": [
+     {
+      "t": "DBMF",
+      "name": "iMGP DBi Managed Futures Strategy ETF",
+      "listing": "US"
+     },
+     {
+      "t": "CGDV",
+      "name": "CI Global Minimum Downside Volatility Index Fund",
+      "listing": "CA"
+     },
+     {
+      "t": "HUTS",
+      "name": "Hamilton Enhanced Utilities ETF Trust Units E",
+      "listing": "CA"
+     },
+     {
+      "t": "ZLE",
+      "name": "BMO Low Volatility Emerging Markets Equity ETF CAD Units Trust Units",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Own the havens while stress builds: hold until fear readings peak and turn.",
+    "why": "Managed futures (DBMF) follow trends and have historically gained in prolonged sell-offs; the others are defensive, low-volatility or income tilts that usually fall less."
+   },
+   "contra": {
+    "phase": "F",
+    "act_now": false,
+    "etfs": [
+     {
+      "t": "PZW",
+      "name": "Invesco RAFI Global Small Mid-ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "BASE",
+      "name": "Evolve Global Materials & Mining Enhanced Yield Index ETF Trust Units -hedged-",
+      "listing": "CA"
+     },
+     {
+      "t": "EBNK",
+      "name": "Evolve European Banks Enhanced Yield ETF CAD Hedged",
+      "listing": "CA"
+     },
+     {
+      "t": "HMAX",
+      "name": "Hamilton Champions CDN Financials Index ETF Trust Units E",
+      "listing": "CA"
+     },
+     {
+      "t": "ZDJ",
+      "name": "BMO Dow Jones Industrial Average Hedged to CAD Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "CGR",
+      "name": "iShares Global Real Estate Index ETF",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Buy what the panic has punished - the Early-recovery ETFs - in stages (e.g. thirds).",
+    "why": "Global stress (dollar spike, EM outflows) hammers European banks, miners and global cyclicals. When the dollar rolls over and China stimulates, they rebound first.",
+    "trigger": "Contra-view extremes (volatility in its top 10% and turning down, extreme bearish sentiment, breadth below 20% then a sharp thrust) AND credit spreads stop widening."
+   },
+   "label": "Global",
+   "needs_refresh": 0
+  },
+  {
+   "name": "Bonds",
+   "phase": "M",
+   "share": 45.1,
+   "runner_up": "S",
+   "runner_up_share": 32.4,
+   "margin": 12.8,
+   "conviction": "Medium",
+   "coverage": 83,
+   "answered": 8,
+   "total": 8,
+   "votes": {
+    "F": 12.5,
+    "E": 0,
+    "V": 10,
+    "M": 45.1,
+    "S": 32.4
+   },
+   "contra_top": "M",
+   "extreme": "M",
+   "trend": {
+    "phase": "M",
+    "etfs": [
+     {
+      "t": "TIP",
+      "name": "iShares TIPS Bond ETF",
+      "listing": "US"
+     },
+     {
+      "t": "FLOT",
+      "name": "iShares Floating Rate Bond ETF",
+      "listing": "US"
+     }
+    ],
+    "idea": "Ride commodities, value, dividends and capex beneficiaries.",
+    "why": "TIPS (TIP) protect against rising inflation; floating-rate notes (FLOT) reset higher as central banks hike."
+   },
+   "contra": {
+    "phase": "M",
+    "act_now": true,
+    "etfs": [
+     {
+      "t": "VGIT",
+      "name": "Vanguard Intermediate-Term Treasury ETF",
+      "listing": "US"
+     },
+     {
+      "t": "AGG",
+      "name": "iShares Core US Aggregate Bond ETF (US; the Canadian AGG is an Evolve enhanced-yield fund)",
+      "listing": "US"
+     },
+     {
+      "t": "XBB",
+      "name": "iShares Core Canadian Universe Bond Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "ZAG",
+      "name": "BMO Aggregate Bond Index ETF",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Rotate defensive into the Slowdown assets while they are cheap and unloved.",
+    "why": "When central banks are hiking, duration is hated; intermediate Treasuries and aggregate bonds (VGIT, AGG, XBB, ZAG) rally once growth slows and cuts get priced.",
+    "trigger": "PMI peaking, yield curve flat/inverted, central bank hawkish, earnings revisions slowing, extreme greed or crowded positioning."
+   },
+   "label": "Bonds",
+   "needs_refresh": 1
+  },
+  {
+   "name": "Commodities",
+   "phase": "M",
+   "share": 34.2,
+   "runner_up": "F",
+   "runner_up_share": 26.1,
+   "margin": 8.1,
+   "conviction": "Medium",
+   "coverage": 63,
+   "answered": 15,
+   "total": 17,
+   "votes": {
+    "F": 26.1,
+    "E": 11.8,
+    "V": 15.9,
+    "M": 34.2,
+    "S": 12
+   },
+   "contra_top": "V",
+   "extreme": null,
+   "trend": {
+    "phase": "M",
+    "etfs": [
+     {
+      "t": "HUC",
+      "name": "Global X Crude Oil ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "HUN",
+      "name": "Global X Natural Gas ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "PDBC",
+      "name": "Invesco Optimum Yield Diversified Commodity Strategy ETF",
+      "listing": "US"
+     },
+     {
+      "t": "DBA",
+      "name": "Invesco DB Agriculture Fund",
+      "listing": "US"
+     },
+     {
+      "t": "MOO",
+      "name": "VanEck Agribusiness ETF",
+      "listing": "US"
+     },
+     {
+      "t": "COW",
+      "name": "iShares Global Agriculture Index ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "HURA",
+      "name": "Global X Uranium Index ETF Trust Units A",
+      "listing": "CA"
+     },
+     {
+      "t": "NLR",
+      "name": "VanEck Uranium and Nuclear ETF",
+      "listing": "US"
+     }
+    ],
+    "idea": "Ride commodities, value, dividends and capex beneficiaries.",
+    "why": "Oil, gas, agriculture, broad commodities and uranium (HUC crude, HUN natural gas, PDBC, DBA, MOO, COW, HURA, NLR) gain from late-cycle inflation and tight supply."
+   },
+   "contra": {
+    "phase": "M",
+    "act_now": false,
+    "etfs": [
+     {
+      "t": "XGD",
+      "name": "iShares S&P/TSX Global Gold Index ETF",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Rotate defensive into the Slowdown assets while they are cheap and unloved.",
+    "why": "At the late-cycle peak, gold miners are cheap relative to energy; when real yields peak and growth slows, miners lead gold higher.",
+    "trigger": "PMI peaking, yield curve flat/inverted, central bank hawkish, earnings revisions slowing, extreme greed or crowded positioning."
+   },
+   "label": "Commodities & crypto",
+   "needs_refresh": 7
+  }
+ ],
+ "signals": {
+  "total": 82,
+  "needs_refresh": 15
+ },
+ "disclaimer": "Rule-based phase votes on public market data; not investment advice."
+}
