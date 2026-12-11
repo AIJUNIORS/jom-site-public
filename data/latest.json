@@ -1,8 +1,8 @@
 {
  "app": "Journey of Money",
  "tagline": "Read. Ride. Turn.",
- "generated_at": "2026-12-11T02:53+00:00",
- "data_updated": "2026-12-09T00:39:08.325Z",
+ "generated_at": "2026-12-11T03:42+00:00",
+ "data_updated": "2026-12-11T03:42:20.805Z",
  "phases": [
   {
    "k": "F",
@@ -34,20 +34,20 @@
   {
    "name": "India",
    "phase": "V",
-   "share": 39,
+   "share": 38.1,
    "runner_up": "E",
-   "runner_up_share": 33.2,
-   "margin": 5.8,
+   "runner_up_share": 32.6,
+   "margin": 5.5,
    "conviction": "Low (signals split)",
-   "coverage": 83,
+   "coverage": 94,
    "answered": 18,
    "total": 18,
    "votes": {
     "F": 0,
-    "E": 33.2,
-    "V": 39,
-    "M": 25.5,
-    "S": 2.3
+    "E": 32.6,
+    "V": 38.1,
+    "M": 24.2,
+    "S": 5.1
    },
    "contra_top": "V",
    "extreme": null,
@@ -158,7 +158,7 @@
     "trigger": "Inflation or breakevens rising, oil above a rising 40-week average, valuations in the top 20%, breadth narrowing while the index makes highs."
    },
    "label": "India",
-   "needs_refresh": 3
+   "needs_refresh": 0
   },
   {
    "name": "US",
@@ -168,7 +168,7 @@
    "runner_up_share": 28.6,
    "margin": 15.7,
    "conviction": "High",
-   "coverage": 87,
+   "coverage": 91,
    "answered": 16,
    "total": 16,
    "votes": {
@@ -276,69 +276,26 @@
   },
   {
    "name": "Canada",
-   "phase": "M",
-   "share": 33.9,
-   "runner_up": "E",
-   "runner_up_share": 20.9,
-   "margin": 13,
+   "phase": "S",
+   "share": 45.9,
+   "runner_up": "M",
+   "runner_up_share": 32.4,
+   "margin": 13.5,
    "conviction": "Medium",
-   "coverage": 66,
+   "coverage": 90,
    "answered": 12,
    "total": 12,
    "votes": {
-    "F": 8.8,
-    "E": 20.9,
-    "V": 19.5,
-    "M": 33.9,
-    "S": 16.9
+    "F": 5,
+    "E": 0,
+    "V": 16.7,
+    "M": 32.4,
+    "S": 45.9
    },
    "contra_top": "V",
    "extreme": null,
    "trend": {
-    "phase": "M",
-    "etfs": [
-     {
-      "t": "XEG",
-      "name": "iShares S&P/TSX Capped Energy Index ETF",
-      "listing": "CA"
-     },
-     {
-      "t": "XMA",
-      "name": "iShares S&P/TSX Capped Materials Index ETF",
-      "listing": "CA"
-     },
-     {
-      "t": "MORE",
-      "name": "Mackenzie Core Resources ETF Trust Unit",
-      "listing": "CA"
-     },
-     {
-      "t": "VDY",
-      "name": "Vanguard FTSE Canadian High Dividend Yield Index ETF",
-      "listing": "CA"
-     },
-     {
-      "t": "ZVC",
-      "name": "BMO MSCI Canada Value Index ETF CAD Units Trust Units",
-      "listing": "CA"
-     },
-     {
-      "t": "MCLC",
-      "name": "Manulife Multifactor Canadian Large Cap Index ETF",
-      "listing": "CA"
-     },
-     {
-      "t": "PPLN",
-      "name": "Global X Equal Weight Canadian Pipelines Index ETF Class A",
-      "listing": "CA"
-     }
-    ],
-    "idea": "Ride commodities, value, dividends and capex beneficiaries.",
-    "why": "Energy (XEG) and materials (XMA) gain from rising oil and metals; MORE (Mackenzie Core Resources) adds resource exposure; dividend, value and multifactor large-cap funds (VDY, ZVC, MCLC) hold up when rates rise. Pipelines (PPLN) have contracted, inflation-linked tolls and high yields."
-   },
-   "contra": {
-    "phase": "M",
-    "act_now": false,
+    "phase": "S",
     "etfs": [
      {
       "t": "XST",
@@ -366,30 +323,48 @@
       "listing": "CA"
      }
     ],
-    "idea": "Rotate defensive into the Slowdown assets while they are cheap and unloved.",
-    "why": "At the peak of an oil/rate cycle, staples, telecoms and quality are cheap. As unemployment and housing turn and the BoC pauses, they lead.",
-    "trigger": "PMI peaking, yield curve flat/inverted, central bank hawkish, earnings revisions slowing, extreme greed or crowded positioning."
+    "idea": "Own defensives and quality as growth slows.",
+    "why": "Staples (XST), quality (FCCQ) and ESG (XESG) tilts are defensive; RING (equal-weight Canadian telecoms) has steady, utility-like cash flows. MART: equal-weight Canadian grocers and staples."
+   },
+   "contra": {
+    "phase": "S",
+    "act_now": false,
+    "etfs": [
+     {
+      "t": "ZLB",
+      "name": "BMO Low Volatility Canadian Equity ETF",
+      "listing": "CA"
+     },
+     {
+      "t": "XUT",
+      "name": "iShares S&P/TSX Capped Utilities Index Fund",
+      "listing": "CA"
+     }
+    ],
+    "idea": "Add Fear-phase hedges (gold, long bonds, low volatility, the dollar) before stress shows up in prices.",
+    "why": "Utilities and low-volatility stocks get ignored in slowdowns; if oil breaks and CAD falls, they hold up - add before the stress.",
+    "trigger": "Sahm rule rising towards 0.5, jobless claims rising, credit spreads widening gradually, earnings downgrades spreading."
    },
    "label": "Canada",
-   "needs_refresh": 4
+   "needs_refresh": 2
   },
   {
    "name": "Global",
    "phase": "F",
    "share": 35.7,
-   "runner_up": "V",
-   "runner_up_share": 33.3,
-   "margin": 2.4,
-   "conviction": "Low (signals split)",
-   "coverage": 86,
+   "runner_up": "S",
+   "runner_up_share": 26.2,
+   "margin": 9.5,
+   "conviction": "Medium",
+   "coverage": 95,
    "answered": 11,
    "total": 11,
    "votes": {
     "F": 35.7,
     "E": 4.8,
-    "V": 33.3,
+    "V": 19,
     "M": 14.3,
-    "S": 11.9
+    "S": 26.2
    },
    "contra_top": "V",
    "extreme": null,
@@ -465,20 +440,20 @@
   {
    "name": "Bonds",
    "phase": "M",
-   "share": 45.1,
+   "share": 46.3,
    "runner_up": "S",
-   "runner_up_share": 32.4,
-   "margin": 12.8,
-   "conviction": "Medium",
-   "coverage": 83,
+   "runner_up_share": 31.3,
+   "margin": 15,
+   "conviction": "High",
+   "coverage": 94,
    "answered": 8,
    "total": 8,
    "votes": {
     "F": 12.5,
     "E": 0,
     "V": 10,
-    "M": 45.1,
-    "S": 32.4
+    "M": 46.3,
+    "S": 31.3
    },
    "contra_top": "M",
    "extreme": "M",
@@ -533,92 +508,107 @@
   },
   {
    "name": "Commodities",
-   "phase": "M",
-   "share": 34.2,
-   "runner_up": "F",
-   "runner_up_share": 26.1,
-   "margin": 8.1,
-   "conviction": "Medium",
-   "coverage": 63,
+   "phase": "F",
+   "share": 48.3,
+   "runner_up": "M",
+   "runner_up_share": 17.4,
+   "margin": 30.9,
+   "conviction": "High",
+   "coverage": 83,
    "answered": 15,
    "total": 17,
    "votes": {
-    "F": 26.1,
+    "F": 48.3,
     "E": 11.8,
-    "V": 15.9,
-    "M": 34.2,
-    "S": 12
+    "V": 10,
+    "M": 17.4,
+    "S": 12.5
    },
    "contra_top": "V",
    "extreme": null,
    "trend": {
-    "phase": "M",
+    "phase": "F",
     "etfs": [
      {
-      "t": "HUC",
-      "name": "Global X Crude Oil ETF",
+      "t": "ZGLD",
+      "name": "BMO Gold Bullion ETF",
       "listing": "CA"
      },
      {
-      "t": "HUN",
-      "name": "Global X Natural Gas ETF",
+      "t": "CGL",
+      "name": "iShares Gold Bullion ETF Hedged",
       "listing": "CA"
      },
      {
-      "t": "PDBC",
-      "name": "Invesco Optimum Yield Diversified Commodity Strategy ETF",
-      "listing": "US"
-     },
-     {
-      "t": "DBA",
-      "name": "Invesco DB Agriculture Fund",
-      "listing": "US"
-     },
-     {
-      "t": "MOO",
-      "name": "VanEck Agribusiness ETF",
-      "listing": "US"
-     },
-     {
-      "t": "COW",
-      "name": "iShares Global Agriculture Index ETF",
+      "t": "MNS",
+      "name": "Canadian Silver Reserves ETR",
       "listing": "CA"
      },
      {
-      "t": "HURA",
-      "name": "Global X Uranium Index ETF Trust Units A",
+      "t": "SVR",
+      "name": "iShares Silver Bullion ETF Hedged ETF",
       "listing": "CA"
-     },
-     {
-      "t": "NLR",
-      "name": "VanEck Uranium and Nuclear ETF",
-      "listing": "US"
      }
     ],
-    "idea": "Ride commodities, value, dividends and capex beneficiaries.",
-    "why": "Oil, gas, agriculture, broad commodities and uranium (HUC crude, HUN natural gas, PDBC, DBA, MOO, COW, HURA, NLR) gain from late-cycle inflation and tight supply."
+    "idea": "Own the havens while stress builds: hold until fear readings peak and turn.",
+    "why": "Gold and silver (ZGLD and CGL (gold, unhedged and CAD-hedged), MNS and SVR (silver)) are safe havens when risk assets fall, unless the dollar is spiking. India gold (GOLDBEES) is mapped under India."
    },
    "contra": {
-    "phase": "M",
+    "phase": "F",
     "act_now": false,
     "etfs": [
      {
-      "t": "XGD",
-      "name": "iShares S&P/TSX Global Gold Index ETF",
+      "t": "COPP",
+      "name": "Global X Copper Producers Index ETF Trust Units A",
+      "listing": "CA"
+     },
+     {
+      "t": "NIKL",
+      "name": "Sprott Nickel Miners ETF",
+      "listing": "US"
+     },
+     {
+      "t": "REMX",
+      "name": "VanEck Rare Earth and Strategic Metals ETF",
+      "listing": "US"
+     },
+     {
+      "t": "SETM",
+      "name": "Sprott Energy Transition Materials ETF",
+      "listing": "US"
+     },
+     {
+      "t": "PALL",
+      "name": "abrdn Physical Palladium Shares ETF",
+      "listing": "US"
+     },
+     {
+      "t": "PPLT",
+      "name": "abrdn Physical Platinum Shares ETF",
+      "listing": "US"
+     },
+     {
+      "t": "COP.UN",
+      "name": "Sprott Physical Copper Trust Trust Units",
+      "listing": "CA"
+     },
+     {
+      "t": "XETM",
+      "name": "iShares S&P/TSX Energy Transition Materials Index ETF Trust Unit",
       "listing": "CA"
      }
     ],
-    "idea": "Rotate defensive into the Slowdown assets while they are cheap and unloved.",
-    "why": "At the late-cycle peak, gold miners are cheap relative to energy; when real yields peak and growth slows, miners lead gold higher.",
-    "trigger": "PMI peaking, yield curve flat/inverted, central bank hawkish, earnings revisions slowing, extreme greed or crowded positioning."
+    "idea": "Buy what the panic has punished - the Early-recovery ETFs - in stages (e.g. thirds).",
+    "why": "Demand fears push industrial metals to deep discounts while gold is crowded. China stimulus and falling inventories turn copper, nickel and PGMs first.",
+    "trigger": "Contra-view extremes (volatility in its top 10% and turning down, extreme bearish sentiment, breadth below 20% then a sharp thrust) AND credit spreads stop widening."
    },
    "label": "Commodities & crypto",
-   "needs_refresh": 7
+   "needs_refresh": 2
   }
  ],
  "signals": {
   "total": 82,
-  "needs_refresh": 15
+  "needs_refresh": 5
  },
  "disclaimer": "Rule-based phase votes on public market data; not investment advice."
 }
